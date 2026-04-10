@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Align Views</Name>
+    <FullClassName>Align.Commands.AlignViewsCommand</FullClassName>
+    <Assembly>Align.dll</Assembly>
+    <AddInId>a1b2c3d4-e5f6-7890-abcd-ef1234567890</AddInId>
+    <VendorId>AlignViews</VendorId>
+    <VendorDescription>Align Floor Plan and Ceiling Plan Views</VendorDescription>
+  </AddIn>
+</RevitAddIns>

@@ -1,0 +1,15 @@
+# Build results
+bin/
+obj/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# NuGet
+packages/
+
+# OS
+Thumbs.db
+Desktop.ini
